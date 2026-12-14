@@ -1,45 +1,248 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101216">
-  <meta name="description" content="Ruoxuan Fu, rendering engineer building real-time graphics systems.">
-  <title>Ruoxuan Fu · Rendering Engineer</title>
-  <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="./">H5uan</a>
-      <nav aria-label="Main navigation">
-        <a href="./" aria-current="page">About</a>
-        <a href="./projects/">Projects</a>
-      </nav>
-    </div>
-  </header>
-  <main class="page">
-    <section class="intro" aria-labelledby="name">
-      <h1 id="name">Ruoxuan Fu</h1>
-      <div class="bio">
-        <p>I build graphics things and currently focus on rendering infrastructure and agentic computer graphics.</p>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fafbfd" />
+    <title>Ruoxuan Fu — Rendering Engineer</title>
+    <meta
+      name="description"
+      content="Ruoxuan Fu (H5uan) — Rendering Engineer working on rendering infrastructure, differentiable rendering, and agentic computer graphics."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="./">H5uan</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./" aria-current="page">About</a>
+          <a href="./projects/">Projects</a>
+          <a
+            href="https://github.com/H5uan"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub <span class="arrow">↗</span></a
+          >
+        </nav>
       </div>
-      <div class="intro-links">
-        <a class="button" href="./projects/">View projects</a>
-        <a class="button button-secondary" href="https://github.com/H5uan">GitHub</a>
-      </div>
-    </section>
+    </header>
 
-    <section class="section" aria-labelledby="experience">
-      <h2 id="experience">Experience</h2>
-      <div class="entry experience">
-        <p class="entry-meta">Li Auto</p>
-        <div>
-          <h3>Rendering Engineer</h3>
-          <p>Building an in-house engine for automotive interfaces.</p>
+    <main>
+      <section class="hero">
+        <div class="shell">
+          <div class="hero-kicker">
+            <span class="mono-index">00 / Profile</span>
+            <span class="mono-meta"
+              >Real-Time Rendering · Mobile · Agentic Graphics</span
+            >
+          </div>
+
+          <h1 class="hero-title">Ruoxuan Fu</h1>
+
+          <div class="grid-12 hero-body">
+            <div class="hero-rail">
+              <span class="mono-meta">Rendering Engineer<br />Li Auto</span>
+            </div>
+
+            <div class="hero-statement">
+              <p class="lead">
+                I build rendering systems and study how images are generated,
+                differentiated, and controlled.
+              </p>
+              <p class="sub-bio">
+                Currently focused on in-house rendering infrastructure for
+                automotive interfaces, while exploring differentiable rendering
+                and agentic computer graphics.
+              </p>
+              <div class="hero-actions">
+                <a class="text-link" href="./projects/">
+                  Selected projects <span class="arrow">→</span>
+                </a>
+                <a
+                  class="text-link text-link--subtle"
+                  href="https://github.com/H5uan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="work-heading">
+        <div class="shell grid-12">
+          <div class="section-rail">
+            <h2 id="work-heading" class="mono-index">01 / Selected Work</h2>
+          </div>
+
+          <div class="section-content">
+            <ol class="work-list">
+              <li class="work-row">
+                <div class="work-main">
+                  <h3 class="entry-title">
+                    <a href="./projects/#mind-engine">Mind Engine</a>
+                  </h3>
+                  <p class="entry-desc">
+                    An in-house rendering engine for automotive interfaces,
+                    spanning scene management, rendering infrastructure, and
+                    particle systems.
+                  </p>
+                </div>
+                <div class="work-aside">
+                  <span class="mono-meta">Infrastructure</span>
+                </div>
+              </li>
+
+              <li class="work-row">
+                <div class="work-main">
+                  <h3 class="entry-title">
+                    <a href="./projects/#eid">Environment Information Display</a>
+                  </h3>
+                  <p class="entry-desc">
+                    An autonomous driving visualization system built directly on
+                    top of Mind Engine.
+                  </p>
+                </div>
+                <div class="work-aside">
+                  <span class="mono-meta">Application</span>
+                </div>
+              </li>
+
+              <li class="work-row">
+                <div class="work-main">
+                  <h3 class="entry-title">
+                    <a href="./projects/#automotive-rd"
+                      >Mesh Simplification &amp; LLM–HMI</a
+                    >
+                  </h3>
+                  <p class="entry-desc">
+                    Normal-aware mesh decimation, differentiable surface
+                    reconstruction, and LLM-driven automotive HMI interaction.
+                  </p>
+                </div>
+                <div class="work-aside">
+                  <span class="mono-meta">Applied R&amp;D</span>
+                </div>
+              </li>
+            </ol>
+
+            <div class="section-footer-link">
+              <a class="text-link" href="./projects/">
+                Read full project notes <span class="arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="experience-heading">
+        <div class="shell grid-12">
+          <div class="section-rail">
+            <h2 id="experience-heading" class="mono-index">02 / Experience</h2>
+          </div>
+
+          <div class="section-content">
+            <div class="record-row">
+              <div class="record-main">
+                <h3 class="record-org">Li Auto</h3>
+                <p class="record-role">Rendering Engineer</p>
+                <p class="record-note">
+                  Building an in-house rendering engine and real-time
+                  visualization systems for automotive interfaces, with current
+                  work on mesh simplification and LLM–HMI interaction.
+                </p>
+              </div>
+              <div class="record-aside">
+                <span class="mono-meta"
+                  ><span class="status-dot" aria-hidden="true"></span
+                  >Current</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="research-heading">
+        <div class="shell grid-12">
+          <div class="section-rail">
+            <h2 id="research-heading" class="mono-index">03 / Focus</h2>
+          </div>
+
+          <div class="section-content">
+            <div class="record-row">
+              <div class="record-main">
+                <h3 class="record-org">Real-Time Rendering Infrastructure</h3>
+                <p class="record-note">
+                  Scene architecture, frame pipelines, and real-time particle
+                  systems engineered for maintainable, deterministic workloads.
+                </p>
+              </div>
+              <div class="record-aside">
+                <span class="mono-meta">Systems</span>
+              </div>
+            </div>
+
+            <div class="record-row">
+              <div class="record-main">
+                <h3 class="record-org">Agentic Graphics</h3>
+                <p class="record-note">
+                  Bridging large language models and autonomous agents with
+                  structured rendering pipelines and automotive HMI interfaces.
+                </p>
+              </div>
+              <div class="record-aside">
+                <span class="mono-meta">Exploration</span>
+              </div>
+            </div>
+
+            <div class="record-row">
+              <div class="record-main">
+                <h3 class="record-org">
+                  High-Performance Rendering on Mobile
+                </h3>
+                <p class="record-note">
+                  Rendering efficiency under tight mobile and embedded GPU
+                  budgets.
+                </p>
+              </div>
+              <div class="record-aside">
+                <span class="mono-meta">Performance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell grid-12">
+        <div class="footer-left">
+          <span class="mono-meta">© 2026 Ruoxuan Fu</span>
+        </div>
+        <div class="footer-mid">
+          <p class="colophon">Set in Inter and IBM Plex Mono.</p>
+        </div>
+        <div class="footer-right">
+          <a
+            href="https://github.com/H5uan"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ↗</a
+          >
+          <a href="#top">Top ↑</a>
         </div>
       </div>
-    </section>
-  </main>
-</body>
+    </footer>
+  </body>
 </html>

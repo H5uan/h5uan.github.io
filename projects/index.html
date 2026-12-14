@@ -1,45 +1,266 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101216">
-  <meta name="description" content="Ruoxuan Fu’s projects at Li Auto.">
-  <title>Projects · Ruoxuan Fu</title>
-  <link rel="stylesheet" href="../style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="../">H5uan</a>
-      <nav aria-label="Main navigation">
-        <a href="../">About</a>
-        <a href="./" aria-current="page">Projects</a>
-      </nav>
-    </div>
-  </header>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fafbfd" />
+    <title>Projects — Ruoxuan Fu</title>
+    <meta
+      name="description"
+      content="Selected projects in rendering infrastructure, automotive visualization, and graphics research by Ruoxuan Fu (H5uan)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="../">H5uan</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../">About</a>
+          <a href="./" aria-current="page">Projects</a>
+          <a
+            href="https://github.com/H5uan"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub <span class="arrow">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
 
-  <main class="page" aria-labelledby="projects-title">
-    <div class="intro projects-intro">
-      <h1 id="projects-title">Projects</h1>
-    </div>
+    <main>
+      <section class="page-intro">
+        <div class="shell">
+          <div class="hero-kicker">
+            <span class="mono-index">Selected Works</span>
+            <span class="mono-meta">01 — 03</span>
+          </div>
 
-    <ul class="project-list">
-      <li class="entry project">
-        <div>
-          <h2>Mind Engine</h2>
-          <p>Developing an in-house rendering engine, including scene management, rendering infrastructure, and a particle system.</p>
+          <h1 class="page-title">Projects</h1>
+
+          <div class="grid-12 page-intro-grid">
+            <div class="hero-rail">
+              <span class="mono-meta">Li Auto<br />Automotive Graphics</span>
+            </div>
+            <p class="page-intro-lead">
+              Selected work at Li Auto spanning in-house rendering
+              infrastructure, autonomous driving visualization, geometry
+              simplification with differentiable surface reconstruction, and
+              LLM–HMI interaction.
+            </p>
+          </div>
+
+          <ol class="toc-list" aria-label="Project chapters">
+            <li class="toc-item">
+              <a class="toc-link" href="#mind-engine">
+                <span class="toc-num mono-meta">01</span>
+                <span class="toc-name">Mind Engine</span>
+                <span class="toc-cat mono-meta">Infrastructure</span>
+                <span class="toc-arrow">↓</span>
+              </a>
+            </li>
+            <li class="toc-item">
+              <a class="toc-link" href="#eid">
+                <span class="toc-num mono-meta">02</span>
+                <span class="toc-name">Environment Information Display</span>
+                <span class="toc-cat mono-meta">Application</span>
+                <span class="toc-arrow">↓</span>
+              </a>
+            </li>
+            <li class="toc-item">
+              <a class="toc-link" href="#automotive-rd">
+                <span class="toc-num mono-meta">03</span>
+                <span class="toc-name"
+                  >Mesh Simplification &amp; LLM–HMI Interaction</span
+                >
+                <span class="toc-cat mono-meta">Applied R&amp;D</span>
+                <span class="toc-arrow">↓</span>
+              </a>
+            </li>
+          </ol>
         </div>
-        <p class="entry-meta">Li Auto</p>
-      </li>
-      <li class="entry project">
-        <div>
-          <h2>Environment Information Display</h2>
-          <p>An autonomous driving visualization system built on Mind Engine.</p>
+      </section>
+
+      <article id="mind-engine" class="chapter">
+        <div class="shell grid-12">
+          <div class="chapter-rail">
+            <span class="mono-index">01 / Infrastructure</span>
+          </div>
+
+          <div class="chapter-main">
+            <h2 class="chapter-title">Mind Engine</h2>
+            <p class="chapter-lead">
+              An in-house real-time rendering engine built for automotive
+              interfaces.
+            </p>
+            <p class="chapter-body">
+              Designed as the foundational graphics layer powering in-vehicle
+              experiences. Work focuses on core engine subsystems that balance
+              visual fidelity, architectural clarity, and predictable runtime
+              performance on embedded automotive hardware.
+            </p>
+
+            <div class="scope-grid">
+              <div class="scope-item">
+                <h3>Scene Management</h3>
+                <p>
+                  Structured scene representation and lifecycle management for
+                  real-time automotive environments.
+                </p>
+              </div>
+              <div class="scope-item">
+                <h3>Rendering Infrastructure</h3>
+                <p>
+                  Core rendering abstractions and pipeline infrastructure built
+                  for extensibility and maintainability.
+                </p>
+              </div>
+              <div class="scope-item">
+                <h3>Particle Systems</h3>
+                <p>
+                  Real-time particle simulation and rendering tailored to
+                  in-vehicle visual feedback and atmospheric effects.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="chapter-meta" aria-label="Project metadata">
+            <dl class="meta-pair">
+              <dt>Organization</dt>
+              <dd>Li Auto</dd>
+            </dl>
+            <dl class="meta-pair">
+              <dt>Role</dt>
+              <dd>Rendering Engineer</dd>
+            </dl>
+            <dl class="meta-pair">
+              <dt>Domain</dt>
+              <dd>Engine Architecture</dd>
+            </dl>
+          </aside>
         </div>
-        <p class="entry-meta">Li Auto</p>
-      </li>
-    </ul>
-  </main>
-</body>
+      </article>
+
+      <article id="eid" class="chapter">
+        <div class="shell grid-12">
+          <div class="chapter-rail">
+            <span class="mono-index">02 / Application</span>
+          </div>
+
+          <div class="chapter-main">
+            <h2 class="chapter-title">Environment Information Display</h2>
+            <p class="chapter-lead">
+              An autonomous driving visualization system built on Mind Engine.
+            </p>
+            <p class="chapter-body">
+              Translates real-time perception and spatial state into legible,
+              high-confidence visual communication for drivers. Serves as the
+              primary real-world application validating and driving the
+              evolution of Mind Engine’s rendering stack.
+            </p>
+            <p class="lineage-note">
+              <strong>System lineage:</strong> Built directly on top of
+              <em>Mind Engine</em> — connecting low-level rendering
+              infrastructure to end-user automotive visualization.
+            </p>
+          </div>
+
+          <aside class="chapter-meta" aria-label="Project metadata">
+            <dl class="meta-pair">
+              <dt>Organization</dt>
+              <dd>Li Auto</dd>
+            </dl>
+            <dl class="meta-pair">
+              <dt>Foundation</dt>
+              <dd>Mind Engine</dd>
+            </dl>
+            <dl class="meta-pair">
+              <dt>Domain</dt>
+              <dd>AD Visualization</dd>
+            </dl>
+          </aside>
+        </div>
+      </article>
+
+      <article id="automotive-rd" class="chapter">
+        <div class="shell grid-12">
+          <div class="chapter-rail">
+            <span class="mono-index">03 / Applied R&amp;D</span>
+          </div>
+
+          <div class="chapter-main">
+            <h2 class="chapter-title">
+              Mesh Simplification &amp; LLM–HMI Interaction
+            </h2>
+            <p class="chapter-lead">
+              Current work at Li Auto bridging automotive geometry optimization,
+              differentiable surface reconstruction, and language-model-driven
+              HMI interfaces.
+            </p>
+            <div class="scope-grid scope-grid--two">
+              <div class="scope-item">
+                <h3>Mesh Simplification &amp; Surface Reconstruction</h3>
+                <p>
+                  Normal-aware QEM decimation, boundary-locked simplification,
+                  and differentiable geometry/normal optimization aimed at
+                  preserving reflection continuity and seam fidelity on
+                  automotive HMI assets under tight triangle budgets.
+                </p>
+              </div>
+              <div class="scope-item">
+                <h3>LLM–HMI Interaction</h3>
+                <p>
+                  Exploring how in-vehicle HMI systems interface with large
+                  language models to connect natural-language intent with
+                  structured, real-time visual state.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="chapter-meta" aria-label="Project metadata">
+            <dl class="meta-pair">
+              <dt>Organization</dt>
+              <dd>Li Auto</dd>
+            </dl>
+            <dl class="meta-pair">
+              <dt>Status</dt>
+              <dd>In Progress</dd>
+            </dl>
+            <dl class="meta-pair">
+              <dt>Domain</dt>
+              <dd>Geometry · Diff. Rendering<br />HMI × LLM</dd>
+            </dl>
+          </aside>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell grid-12">
+        <div class="footer-left">
+          <span class="mono-meta">© 2026 Ruoxuan Fu</span>
+        </div>
+        <div class="footer-mid">
+          <p class="colophon">Set in Inter and IBM Plex Mono.</p>
+        </div>
+        <div class="footer-right">
+          <a
+            href="https://github.com/H5uan"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ↗</a
+          >
+          <a href="#top">Top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
